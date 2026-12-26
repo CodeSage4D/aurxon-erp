@@ -160,4 +160,4 @@ npm run build
 ## ⚖️ Legal & Trademarks
 
 Copyright © 2026 AURXON Technologies Private Limited. All Rights Reserved.  
-AURXON™ and EDUVAULT™ are trademarks of AURXON Technologies Private Limited.
+AURXON™ and EDUVAULT™ are trademarks of AURXON Technologies Private Limited
